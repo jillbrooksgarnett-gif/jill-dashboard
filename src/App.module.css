@@ -1,0 +1,79 @@
+.shell {
+  max-width: 480px;
+  margin: 0 auto;
+  padding: 0 0 80px;
+  min-height: 100dvh;
+}
+
+.header {
+  padding: 24px 16px 0;
+}
+
+.greeting {
+  font-size: 12px;
+  color: var(--text-2);
+  margin-bottom: 2px;
+}
+
+.name {
+  font-size: 22px;
+  font-weight: 500;
+  margin-bottom: 2px;
+}
+
+.date {
+  font-size: 13px;
+  color: var(--text-2);
+  margin-bottom: 16px;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.statCard {
+  background: var(--bg-2);
+  border-radius: var(--radius-md);
+  padding: 10px 12px;
+}
+
+.statLabel {
+  font-size: 11px;
+  color: var(--text-2);
+  margin-bottom: 3px;
+}
+
+.statValue {
+  font-size: 20px;
+  font-weight: 500;
+}
+
+.tabs {
+  display: flex;
+  gap: 8px;
+  padding: 0 16px 16px;
+  flex-wrap: wrap;
+}
+
+.tab {
+  background: transparent;
+  border: 0.5px solid var(--border-md);
+  border-radius: 20px;
+  padding: 5px 14px;
+  font-size: 13px;
+  color: var(--text-2);
+  cursor: pointer;
+}
+
+.tabOn {
+  background: var(--teal);
+  border-color: var(--teal);
+  color: var(--teal-text);
+}
+
+.content {
+  padding: 0 16px;
+}

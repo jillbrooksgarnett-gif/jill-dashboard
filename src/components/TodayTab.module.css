@@ -1,0 +1,96 @@
+.card {
+  background: var(--bg);
+  border: 0.5px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 1rem 1.25rem;
+  margin-bottom: 16px;
+}
+
+.sectionLabel {
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--text-2);
+  margin-bottom: 12px;
+  text-transform: lowercase;
+  letter-spacing: 0.03em;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 0;
+  border-bottom: 0.5px solid var(--border);
+}
+.row:last-child { border-bottom: none; }
+
+.num {
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--amber);
+  width: 14px;
+  flex-shrink: 0;
+}
+
+.check {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  border: 0.5px solid var(--border-md);
+  background: transparent;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  padding: 0;
+  cursor: pointer;
+}
+.checkDone {
+  background: var(--teal);
+  border-color: var(--teal);
+}
+
+.priInput {
+  border: none;
+  background: transparent;
+  font-size: 14px;
+  flex: 1;
+  outline: none;
+  padding: 0;
+  color: var(--text);
+}
+.priDone {
+  text-decoration: line-through;
+  color: var(--text-3);
+}
+
+.goalRow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: var(--bg);
+  border: 0.5px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 12px 14px;
+  margin-bottom: 8px;
+}
+.goalLeft { flex: 1; }
+.goalArea {
+  font-size: 11px;
+  font-weight: 500;
+  color: var(--teal);
+  margin-bottom: 2px;
+  letter-spacing: 0.04em;
+}
+.goalText { font-size: 13px; }
+.goalPct {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--amber);
+  flex-shrink: 0;
+}
+.empty {
+  font-size: 13px;
+  color: var(--text-2);
+  padding: 4px 0 12px;
+}
